@@ -1,5 +1,5 @@
 import React from "react";
-import { CourseModel } from "../models/CourseModel";
+import type { CourseModel } from "../models/CourseModel";
 import "./CourseComponent.css";
 
 interface Props {
@@ -15,4 +15,4 @@ const CourseComponent: React.FC<Props> = ({ course }) => {
     );
 };
 
-export default
+export default CourseComponent
