@@ -1,12 +1,12 @@
-import './App.css'
-import {CourseComponent} from "./assets/Components/course-component/courseComponent.tsx";
+import './App.css';
+import {FamilyComponent} from "./components/family-component/FamilyComponent.tsx";
 
 function App() {
+    return (
+        <>
+        <FamilyComponent />
+        </>
+    );
+};
 
-  return (
-      <>
-        <CoursesComponent/>
-          </>
-  );
-
-export default App
+export default App;
