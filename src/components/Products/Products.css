@@ -1,0 +1,34 @@
+h2{
+    color: black;
+}
+.products{
+    padding: 20px;
+    font-family: Arial, sans-serif;
+    background-color: pink;
+}
+.product-grid{
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+    gap: 15px;
+}
+.product-card{
+    border: 1px solid #ccc;
+    padding: 10px;
+    border-radius: 6px;
+    background: #f9f9f9;
+    text-align: center;
+}
+.product-card img{
+    max-width: 100%;
+    height: auto;
+    margin-bottom: 10px;
+}
+.product-card h3{
+    margin: 0 0 10px;
+    font-size: 16px;
+    color: black;
+}
+.product-card p{
+    font-size: 14px;
+    margin: 0 0 5px;
+}
