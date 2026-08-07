@@ -6,7 +6,7 @@ export const SwitchTheme = () => {
 
     return (
         <button onClick={toggleTheme}>
-            Switch to {theme === "light" ? "dark" : "light"} theme
+            Switch to {theme === "light" ? "Dark" : "Light"} Theme
         </button>
     );
 };
