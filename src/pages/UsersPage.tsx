@@ -22,7 +22,6 @@ export const UsersPage = () => {
     useEffect(() => {
         dispatch(userActions.loadUsers()); // асинхронний thunk, який тягне юзерів з API
     }, [dispatch]);
-    // 👆 тепер ESLint задоволений: dispatch додано у залежності
 
     // JSX — розмітка сторінки
     return (
